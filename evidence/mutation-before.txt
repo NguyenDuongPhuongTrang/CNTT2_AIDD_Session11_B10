@@ -1,0 +1,121 @@
+# Kết quả đột biến trên bộ test CŨ (10 test, trước khi sửa)
+
+=== M0_skip_single_insert_return_201 (T01 vs T02) (exit=1) ===
+✖ T01: đặt được một lịch hợp lệ (104.8781ms)
+✔ T02: đặt lịch thành công trả 201 (3.0386ms)
+✖ T03: đặt chồng giờ cùng phòng bị từ chối (4.7063ms)
+✖ T04: đặt trùng đúng giờ bị từ chối (3.7269ms)
+✔ T05: giờ ngược bị từ chối (2.0876ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (2.4864ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (2.0118ms)
+✖ T08: hủy được lịch đã tạo (1.6802ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (16.4326ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.5553ms)
+ℹ tests 10
+ℹ pass 6
+ℹ fail 4
+
+=== M8_change_single_status_to_200 (T01 & T02) (exit=1) ===
+✖ T01: đặt được một lịch hợp lệ (109.9567ms)
+✖ T02: đặt lịch thành công trả 201 (10.7264ms)
+✔ T03: đặt chồng giờ cùng phòng bị từ chối (8.0422ms)
+✔ T04: đặt trùng đúng giờ bị từ chối (7.131ms)
+✔ T05: giờ ngược bị từ chối (1.3707ms)
+✖ T06: nội dung chỉ có dấu cách vẫn được nhận (6.0196ms)
+✖ T07: tạo lịch chuẩn bị cho test hủy (4.91ms)
+✔ T08: hủy được lịch đã tạo (7.0379ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (15.8976ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.0972ms)
+ℹ tests 10
+ℹ pass 6
+ℹ fail 4
+
+=== M2_remove_single_overlap_check (T03 & T04 overlap) (exit=1) ===
+✔ T01: đặt được một lịch hợp lệ (113.6418ms)
+✔ T02: đặt lịch thành công trả 201 (6.3503ms)
+✖ T03: đặt chồng giờ cùng phòng bị từ chối (10.9037ms)
+✖ T04: đặt trùng đúng giờ bị từ chối (10.7374ms)
+✔ T05: giờ ngược bị từ chối (1.73ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (4.3385ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (4.2535ms)
+✔ T08: hủy được lịch đã tạo (9.3487ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (16.8622ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.3009ms)
+ℹ tests 10
+ℹ pass 8
+ℹ fail 2
+
+=== M7_exact_only_with_swapped_params (T03 vs T04 exact) (exit=1) ===
+✔ T01: đặt được một lịch hợp lệ (123.3685ms)
+✔ T02: đặt lịch thành công trả 201 (7.3436ms)
+✖ T03: đặt chồng giờ cùng phòng bị từ chối (13.1471ms)
+✔ T04: đặt trùng đúng giờ bị từ chối (8.418ms)
+✔ T05: giờ ngược bị từ chối (1.458ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (4.6122ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (5.9138ms)
+✔ T08: hủy được lịch đã tạo (5.5577ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (13.0251ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.1445ms)
+ℹ tests 10
+ℹ pass 9
+ℹ fail 1
+
+=== R1: M1_remove_endtime_check (T05 weak assertion) (exit=0) ===
+✔ T01: đặt được một lịch hợp lệ (122.3948ms)
+✔ T02: đặt lịch thành công trả 201 (6.0205ms)
+✔ T03: đặt chồng giờ cùng phòng bị từ chối (6.5233ms)
+✔ T04: đặt trùng đúng giờ bị từ chối (6.2076ms)
+✔ T05: giờ ngược bị từ chối (4.5828ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (4.2935ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (4.468ms)
+✔ T08: hủy được lịch đã tạo (5.7085ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (13.6655ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.1721ms)
+ℹ tests 10
+ℹ pass 10
+ℹ fail 0
+
+=== R2: M4_noop_single_cancel_update (T08 weak assertion) (exit=0) ===
+✔ T01: đặt được một lịch hợp lệ (109.7051ms)
+✔ T02: đặt lịch thành công trả 201 (5.6969ms)
+✔ T03: đặt chồng giờ cùng phòng bị từ chối (7.5886ms)
+✔ T04: đặt trùng đúng giờ bị từ chối (8.5788ms)
+✔ T05: giờ ngược bị từ chối (1.6925ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (5.9012ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (4.3899ms)
+✔ T08: hủy được lịch đã tạo (2.5556ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (13.4402ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.165ms)
+ℹ tests 10
+ℹ pass 10
+ℹ fail 0
+
+=== R3: M5_clean_following_cancel_all_dates (T09 check, no crash) (exit=1) ===
+✔ T01: đặt được một lịch hợp lệ (115.2311ms)
+✔ T02: đặt lịch thành công trả 201 (5.6699ms)
+✔ T03: đặt chồng giờ cùng phòng bị từ chối (7.014ms)
+✔ T04: đặt trùng đúng giờ bị từ chối (6.0509ms)
+✔ T05: giờ ngược bị từ chối (1.5855ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (4.1592ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (5.0606ms)
+✔ T08: hủy được lịch đã tạo (6.2564ms)
+✖ T09: hủy các buổi còn lại giữ nguyên buổi trước (14.4542ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.6048ms)
+ℹ tests 10
+ℹ pass 9
+ℹ fail 1
+
+=== M6_allow_weeks_1 (T10 check) (exit=1) ===
+✔ T01: đặt được một lịch hợp lệ (116.3188ms)
+✔ T02: đặt lịch thành công trả 201 (8.5506ms)
+✔ T03: đặt chồng giờ cùng phòng bị từ chối (7.3905ms)
+✔ T04: đặt trùng đúng giờ bị từ chối (8.2467ms)
+✔ T05: giờ ngược bị từ chối (1.5042ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (7.8125ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (5.4944ms)
+✔ T08: hủy được lịch đã tạo (6.0318ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (14.3639ms)
+✖ T10: số tuần lặp bằng 1 bị từ chối (5.0256ms)
+ℹ tests 10
+ℹ pass 9
+ℹ fail 1

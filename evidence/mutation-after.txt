@@ -1,0 +1,120 @@
+=== R1: Bỏ kiểm tra endTime <= startTime (giờ ngược / bằng nhau) (exit=1) ===
+✔ T01: đặt được một lịch hợp lệ (178.4796ms)
+✔ T03: đặt chồng giờ hoặc trùng đúng giờ cùng phòng bị từ chối (15.9011ms)
+✖ T05: giờ ngược hoặc bằng nhau bị từ chối (7.9553ms)
+✔ T06: nội dung chỉ có dấu cách bị từ chối (3.7485ms)
+✔ T08: hủy được lịch đã tạo và mở lại khung giờ (16.7041ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (12.8777ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (2.0371ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 366.1335
+
+✖ failing tests:
+
+test at tests\mixed.test.js:31:1
+✖ T05: giờ ngược hoặc bằng nhau bị từ chối (7.9553ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  201 !== 400
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS11/ex10/app/tests/mixed.test.js:33:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 201,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+=== R2: Bỏ UPDATE trạng thái cancelled cho hủy đơn (scope = single) (exit=1) ===
+✔ T01: đặt được một lịch hợp lệ (123.2539ms)
+✔ T03: đặt chồng giờ hoặc trùng đúng giờ cùng phòng bị từ chối (13.5325ms)
+✔ T05: giờ ngược hoặc bằng nhau bị từ chối (4.7278ms)
+✔ T06: nội dung chỉ có dấu cách bị từ chối (2.7177ms)
+✖ T08: hủy được lịch đã tạo và mở lại khung giờ (10.3049ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (16.0373ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (2.3574ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 289.4388
+
+✖ failing tests:
+
+test at tests\mixed.test.js:50:1
+✖ T08: hủy được lịch đã tạo và mở lại khung giờ (10.3049ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'booked'
+  - 'cancelled'
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS11/ex10/app/tests/mixed.test.js:62:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'booked',
+    expected: 'cancelled',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+=== R3: Bỏ điều kiện date >= ? ở hủy các buổi còn lại (scope = following) (exit=1) ===
+✔ T01: đặt được một lịch hợp lệ (135.7756ms)
+✔ T03: đặt chồng giờ hoặc trùng đúng giờ cùng phòng bị từ chối (13.5219ms)
+✔ T05: giờ ngược hoặc bằng nhau bị từ chối (4.6385ms)
+✔ T06: nội dung chỉ có dấu cách bị từ chối (2.5333ms)
+✔ T08: hủy được lịch đã tạo và mở lại khung giờ (14.9597ms)
+✖ T09: hủy các buổi còn lại giữ nguyên buổi trước (14.3778ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (2.9285ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 306.2125
+
+✖ failing tests:
+
+test at tests\mixed.test.js:68:1
+✖ T09: hủy các buổi còn lại giữ nguyên buổi trước (14.3778ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  -   'booked',
+      'cancelled',
+      'cancelled',
+  +   'cancelled'
+    ]
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS11/ex10/app/tests/mixed.test.js:77:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'cancelled', 'cancelled', 'cancelled' ],
+    expected: [ 'booked', 'cancelled', 'cancelled' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+[Đã khôi phục nguyên trạng app/server/index.js]

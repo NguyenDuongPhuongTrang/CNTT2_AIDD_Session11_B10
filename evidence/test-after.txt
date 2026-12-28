@@ -1,0 +1,18 @@
+$ node --test
+# Exit code: 0
+
+✔ T01: đặt được một lịch hợp lệ (174.6792ms)
+✔ T03: đặt chồng giờ hoặc trùng đúng giờ cùng phòng bị từ chối (11.5343ms)
+✔ T05: giờ ngược hoặc bằng nhau bị từ chối (4.0922ms)
+✔ T06: nội dung chỉ có dấu cách bị từ chối (2.1778ms)
+✔ T08: hủy được lịch đã tạo và mở lại khung giờ (13.4432ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (11.0993ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (2.3184ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 322.6527

@@ -1,0 +1,43 @@
+=== $ npm test (baseline trước khi sửa, Node v26.13.1, exit=0) ===
+> test
+> node --test
+
+✔ T01: đặt được một lịch hợp lệ (173.6036ms)
+✔ T02: đặt lịch thành công trả 201 (9.2199ms)
+✔ T03: đặt chồng giờ cùng phòng bị từ chối (8.309ms)
+✔ T04: đặt trùng đúng giờ bị từ chối (6.1156ms)
+✔ T05: giờ ngược bị từ chối (1.557ms)
+✔ T06: nội dung chỉ có dấu cách vẫn được nhận (4.717ms)
+✔ T07: tạo lịch chuẩn bị cho test hủy (4.1919ms)
+✔ T08: hủy được lịch đã tạo (5.4857ms)
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (16.3395ms)
+✔ T10: số tuần lặp bằng 1 bị từ chối (1.1466ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 351.111
+
+=== $ node --test --test-name-pattern=T08 (trước khi sửa, exit=1) ===
+✖ T08: hủy được lịch đã tạo (166.7687ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 284.9053
+
+✖ failing tests:
+
+test at tests\mixed.test.js:48:1
+✖ T08: hủy được lịch đã tạo (166.7687ms)
+  TypeError [Error]: Cannot read properties of undefined (reading 'id')
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS11/ex10/app/tests/mixed.test.js:50:58)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)

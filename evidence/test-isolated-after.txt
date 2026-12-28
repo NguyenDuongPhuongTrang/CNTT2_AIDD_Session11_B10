@@ -1,0 +1,76 @@
+=== $ node --test --test-name-pattern=T01 (exit=0) ===
+✔ T01: đặt được một lịch hợp lệ (177.9445ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 291.4234
+
+=== $ node --test --test-name-pattern=T03 (exit=0) ===
+✔ T03: đặt chồng giờ hoặc trùng đúng giờ cùng phòng bị từ chối (220.5405ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 359.2144
+
+=== $ node --test --test-name-pattern=T05 (exit=0) ===
+✔ T05: giờ ngược hoặc bằng nhau bị từ chối (179.0162ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 308.7108
+
+=== $ node --test --test-name-pattern=T06 (exit=0) ===
+✔ T06: nội dung chỉ có dấu cách bị từ chối (184.6551ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 326.1476
+
+=== $ node --test --test-name-pattern=T08 (exit=0) ===
+✔ T08: hủy được lịch đã tạo và mở lại khung giờ (188.008ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 321.7511
+
+=== $ node --test --test-name-pattern=T09 (exit=0) ===
+✔ T09: hủy các buổi còn lại giữ nguyên buổi trước (143.0551ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 264.4441
+
+=== $ node --test --test-name-pattern=T10 (exit=0) ===
+✔ T10: số tuần lặp bằng 1 bị từ chối (176.5487ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 305.4341
